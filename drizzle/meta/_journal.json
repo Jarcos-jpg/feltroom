@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1793878283839,
+      "tag": "0000_married_swordsman",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1793999103150,
+      "tag": "0001_black_mantis",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1794316233451,
+      "tag": "0002_kind_excalibur",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1794317421418,
+      "tag": "0003_sticky_phantom_reporter",
+      "breakpoints": true
+    }
+  ]
+}
