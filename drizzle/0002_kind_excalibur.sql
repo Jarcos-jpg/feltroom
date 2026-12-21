@@ -1,0 +1,1 @@
+ALTER TABLE `members` ADD `history_hidden` integer DEFAULT 0 NOT NULL;
